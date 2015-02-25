@@ -2,4 +2,4 @@
 
 2) Put in `content/themes` Ghost folder.
 
-3) Deploy a new version of your server and select in the UI view.
+3) Deploy your server. Then Enter in the Admin area and changes the theme in the UI panel.

@@ -4,14 +4,14 @@
 $ git clone https://github.com/Kikobeats/uno-zen
 ```
 
-2) Inside the folder exec `npm install && bower install` for install the dependencies.
+3) Inside the folder exec `npm install && bower install` for install the dependencies.
 
-3) In one terminal run your Ghost server for development and in other run `gulp`. This prepare the theme for development mode using BrowserSync.
+4) In one terminal run your Ghost server for development and in other run `gulp` command. You should see something like this:
 
-5) Create your favicons with [Favicon Generator](http://realfavicongenerator.net/) and puts it in `assets/img`
+![](http://i.imgur.com/Gf4gPR2.png)
 
-6) For change the cover image you want to replace the `assets/img/cover.jpg` file. If you put another with different extensin remember modify the CSS for do it.
+4) For development we use [BrowserSync](http://www.browsersync.io/). This make easy try the theme between different devices (mobile, laptop, tablet,...) and reload the code under changes. Enter in `http://localhost:3001/` to see the BrowserSync panel.
 
-4) When you want to prepare a new build just run `gulp build`.
+5) When you consider that the development is done and you want to deploy a new version, package your code using `gulp build` command, that minify and concatenate all necessary code.
 
-5) Deploy a new version!
+Happy coding!
