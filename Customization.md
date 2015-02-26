@@ -1,6 +1,6 @@
 ## Google Analytics
 
-Edit `partials/google-analytics.hbs` put your domain ID in the line 6 like:
+Edit `partials/google-analytics.hbs` put your [Google Analytics](http://www.google.com/analytics) domain ID in the line 6 like:
 
 ```
 ga('create', 'UA-YOURIDHERE', 'auto');
@@ -8,7 +8,11 @@ ga('create', 'UA-YOURIDHERE', 'auto');
 
 ## Comments
 
-Edit `partials/comments.hbs` and put your disqus shorcut in the line 5 like:
+Edit `partials/comments.hbs` and put your [Disqus](https://disqus.com) shorcut in the line 5 like:
+
+```
+var disqus_shortname = 'myShorcut';
+```
 
 ## Names
 
