@@ -14,7 +14,11 @@ Edit `partials/comments.hbs` and put your [Disqus](https://disqus.com) shorcut i
 var disqus_shortname = 'myShorcut';
 ```
 
-## Names
+## Sidebar Name
+
+Edit the file `partials/aside.hbs` and change the name to show modifying the `h1` header. 
+
+The description is automatically obtained from the description of the blog.
 
 ## Colors
 
@@ -35,5 +39,10 @@ Create your favicons with [Favicon Generator](http://realfavicongenerator.net/) 
 ## Cover
 
 Replace the `assets/img/cover.jpg` file. If you put another with different extensin remember modify the CSS for do it.
+
+## Multiaccount support
+
+You can enable the multiaccount support for post editing the `posts.hbs` and editing the code commented inside the meta post information.
+
 
 
