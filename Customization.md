@@ -1,14 +1,28 @@
+## Google Analytics
+
+Edit `partials/google-analytics.hbs` put your domain ID in the line 6 like:
+
+```
+ga('create', 'UA-YOURIDHERE', 'auto');
+```
+
+## Comments
+
+Edit `partials/comments.hbs` and put your disqus shorcut in the line 5 like:
+
+## Names
+
 ## Colors
 
-Just need to modify the file `assets/scss/modules/_variables.scss`.
+Edit the file `assets/scss/modules/_variables.scss`.
 
 ## Social Networks
 
-Edit the file `social.hbs` inside `partials` folder
+Edit the file `partials/social.hbs`.
 
 ## Links
 
-Edit the file `links.hbs` inside `partials` folder
+Edit the file `partials/links.hbs`
 
 ## Favicon
 
